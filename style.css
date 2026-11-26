@@ -1,0 +1,674 @@
+
+body {
+    font-family: Arial, sans-serif;
+    color: #242424;
+    overflow-x: hidden;
+    background: white;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.ichki {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.fon {
+    background-image: url("./66ed178b21437fb8ce64d6f98b4bb6daa050433c.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.yuqori {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(10px);
+}
+
+.yuqori .ichki {
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logotip {
+    font-size: 17px;
+    font-weight: bold;
+    color: #368de0;
+    white-space: nowrap;
+}
+
+.manzil {
+    display: flex;
+    gap: 7px;
+    font-size: 11px;
+    color: #777;
+    line-height: 1.4;
+}
+
+.manzil span {
+    color: #1680df;
+}
+
+.navigatsiya {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navigatsiya a {
+    font-size: 12px;
+    color: #666;
+    transition: 0.3s;
+}
+
+.navigatsiya a:hover {
+    color: #147be0;
+}
+
+.ijtimoiy {
+    display: flex;
+    gap: 10px;
+}
+
+.ijtimoiy a {
+    width: 23px;
+    height: 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: white;
+    color: #1677d5;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#menyu {
+    display: none;
+}
+
+.tugma {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.tugma span {
+    width: 25px;
+    height: 3px;
+    background: #1677d5;
+    border-radius: 5px;
+}
+
+.bosh {
+    min-height: 680px;
+    position: relative;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.35)),
+        url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.bosh .ichki {
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.matn {
+    width: 62%;
+    position: relative;
+    z-index: 3;
+    padding-top: 55px;
+}
+
+.matn h1 {
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.12;
+    font-weight: 800;
+    color: #3187dc;
+    margin-bottom: 25px;
+}
+
+.matn h1 span {
+    display: block;
+}
+
+.tavsif {
+    max-width: 530px;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 32px;
+}
+
+.tavsif span {
+    color: #2582db;
+}
+
+.asosiy {
+    min-height: 60px;
+    width: fit-content;
+    padding: 0 35px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #1685ee, #0862c5);
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0, 100, 220, 0.2);
+    transition: 0.3s;
+}
+
+.asosiy:hover {
+    transform: translateY(-3px);
+}
+
+.statistika {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 45px;
+    max-width: 750px;
+}
+
+.karta {
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.karta > div {
+    min-width: 0;
+}
+
+.karta strong {
+    display: block;
+    color: #2383df;
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.karta p {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #666;
+}
+
+.belgi {
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.belgi img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.mutaxassis {
+    position: absolute;
+    right: -10px;
+    bottom: 0;
+    width: 43%;
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 2;
+}
+
+.odam {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: bottom;
+}
+
+.malumot {
+    position: absolute;
+    bottom: 30px;
+    left: 20%;
+    color: white;
+    z-index: 4;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+.malumot strong {
+    font-size: 16px;
+}
+
+.malumot p {
+    font-size: 11px;
+    line-height: 1.4;
+    margin-top: 4px;
+}
+
+.video {
+    position: absolute;
+    left: -8%;
+    top: 42%;
+    z-index: 5;
+    width: 140px;
+    padding: 8px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.rasm {
+    position: relative;
+}
+
+.rasm img {
+    width: 100%;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #0879df;
+    color: white;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 11px;
+}
+
+.video p {
+    font-size: 10px;
+    line-height: 1.3;
+    margin-top: 7px;
+}
+
+.video small {
+    display: block;
+    margin-top: 5px;
+    font-size: 9px;
+    color: #777;
+}
+
+.xizmatlar {
+    padding: 90px 0;
+    min-height: 650px;
+    background: linear-gradient(140deg, #f2f6f9, white);
+}
+
+.sarlavha {
+    text-align: center;
+    color: #2582dc;
+    font-size: clamp(26px, 3.5vw, 40px);
+    font-weight: 800;
+    margin-bottom: 45px;
+}
+
+.ochilma {
+    max-width: 850px;
+    margin: auto;
+}
+
+.ochilma details {
+    margin-bottom: 15px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.09);
+    overflow: hidden;
+}
+
+.ochilma summary {
+    min-height: 55px;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    list-style: none;
+    cursor: pointer;
+    font-size: 15px;
+    color: #333;
+}
+
+.ochilma summary::-webkit-details-marker {
+    display: none;
+}
+
+.strelka {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #0877df;
+    color: white;
+    font-size: 23px;
+    transition: 0.3s;
+}
+
+.ochilma details[open] .strelka {
+    transform: rotate(180deg);
+}
+
+.izoh {
+    padding: 5px 20px 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+
+@media (max-width: 1024px) {
+
+    .navigatsiya {
+        gap: 12px;
+    }
+
+    .navigatsiya a {
+        font-size: 11px;
+    }
+
+    .manzil {
+        font-size: 9px;
+    }
+
+    .bosh,
+    .bosh .ichki {
+        min-height: 600px;
+    }
+
+    .matn {
+        width: 60%;
+    }
+
+    .matn h1 {
+        font-size: clamp(28px, 4vw, 38px);
+    }
+
+    .tavsif {
+        font-size: 15px;
+        max-width: 430px;
+    }
+
+    .mutaxassis {
+        width: 43%;
+        right: 0;
+    }
+
+    .statistika {
+        gap: 8px;
+    }
+
+    .karta {
+        padding: 9px;
+    }
+
+    .karta p {
+        font-size: 9px;
+    }
+
+    .belgi {
+        width: 60px;
+        height: 60px;
+    }
+
+    .video {
+        width: 115px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .yuqori .ichki {
+        min-height: 65px;
+    }
+
+    .logotip {
+        font-size: 16px;
+    }
+
+    .manzil,
+    .ijtimoiy {
+        display: none;
+    }
+
+    .tugma {
+        display: flex;
+        z-index: 102;
+    }
+
+    .navigatsiya {
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        background: white;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+        max-height: 0;
+        overflow: hidden;
+        transition: 0.35s;
+    }
+
+    .navigatsiya a {
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+        font-size: 14px;
+        border-bottom: 1px solid #eee;
+    }
+
+    #menyu:checked ~ .navigatsiya {
+        max-height: 350px;
+    }
+
+    .bosh {
+        min-height: auto;
+    }
+
+    .bosh .ichki {
+        min-height: auto;
+        flex-direction: column;
+        padding-top: 110px;
+    }
+
+    .matn {
+        width: 100%;
+        padding-top: 0;
+        text-align: center;
+    }
+
+    .matn h1 {
+        font-size: clamp(27px, 7vw, 38px);
+        line-height: 1.15;
+        margin-bottom: 20px;
+    }
+
+    .tavsif {
+        max-width: 500px;
+        margin: 0 auto 25px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .asosiy {
+        min-height: 55px;
+        padding: 0 25px;
+        font-size: 11px;
+    }
+
+    .statistika {
+        width: 100%;
+        max-width: 500px;
+        margin: 30px auto;
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .karta {
+        min-height: 75px;
+        padding: 12px 18px;
+        text-align: left;
+    }
+
+    .karta strong {
+        font-size: 16px;
+    }
+
+    .karta p {
+        font-size: 11px;
+    }
+
+    .belgi {
+        width: 65px;
+        height: 65px;
+    }
+
+    .mutaxassis {
+        position: relative;
+        width: min(100%, 360px);
+        height: 390px;
+        right: auto;
+        bottom: auto;
+        margin: auto;
+    }
+
+    .odam {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .malumot {
+        bottom: 15px;
+        left: 15%;
+    }
+
+    .malumot strong {
+        font-size: 14px;
+    }
+
+    .malumot p {
+        font-size: 10px;
+    }
+
+    .video {
+        width: 110px;
+        left: -5px;
+        top: 30%;
+    }
+
+    .xizmatlar {
+        padding: 60px 0;
+        min-height: auto;
+    }
+
+    .sarlavha {
+        font-size: clamp(23px, 6vw, 30px);
+        margin-bottom: 30px;
+        line-height: 1.25;
+    }
+
+    .ochilma details {
+        margin-bottom: 12px;
+    }
+
+    .ochilma summary {
+        min-height: 58px;
+        padding: 12px 13px;
+        font-size: 13px;
+    }
+
+    .strelka {
+        width: 26px;
+        height: 26px;
+        font-size: 20px;
+    }
+
+    .izoh {
+        padding: 5px 13px 16px;
+        font-size: 12px;
+    }
+
+    .aloqa {
+        padding: 60px 0;
+    }
+
+    .aloqa h2 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .aloqa p {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .bosh .ichki {
+        padding-top: 95px;
+    }
+
+    .matn h1 {
+        font-size: 25px;
+    }
+
+    .tavsif {
+        font-size: 13px;
+    }
+
+    .mutaxassis {
+        height: 320px;
+    }
+
+    .karta {
+        min-height: 68px;
+    }
+
+    .ochilma summary {
+        font-size: 12px;
+    }
+}
